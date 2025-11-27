@@ -1,0 +1,12 @@
+plugins:
+  multilingual_slugs_enabled:
+    default: true
+    client: false
+
+  multilingual_slugs_locales:
+    default: "en,pl"
+    client: false
+
+  multilingual_slugs_locale_domain_map:
+    default: "pl=forum.jakwyleczylem.pl|en=forum.howicured.org"
+    client: true
